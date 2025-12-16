@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useCallback } from "react";
 import useEmblaCarousel from "embla-carousel-react";
+import Autoplay from "embla-carousel-autoplay";
 import { TiltCard } from "@/components/ui/tilt-card";
 import { motion } from "framer-motion";
 import { ChevronLeft, ChevronRight, ExternalLink } from "lucide-react";
@@ -107,7 +108,10 @@ export function Projects() {
     align: "center", 
     containScroll: "trimSnaps",
     dragFree: false
-  });
+  }, [
+    Autoplay({ delay: 4000, stopOnInteraction: true })
+  ]);
+  
   const [selectedIndex, setSelectedIndex] = useState(0);
 
   const scrollPrev = useCallback(() => emblaApi && emblaApi.scrollPrev(), [emblaApi]);

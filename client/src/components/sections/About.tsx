@@ -1,8 +1,8 @@
 import { TiltCard } from "@/components/ui/tilt-card";
 import { motion } from "framer-motion";
-import img1 from "@assets/9_1765887500753.jpeg";
-import img2 from "@assets/8_1765887500755.jpeg";
-import img3 from "@assets/7_1765887500757.jpeg";
+import img1 from "@assets/stock_images/futuristic_humanoid__34c8c162.jpg";
+import img2 from "@assets/stock_images/advanced_ai_laborato_e936c916.jpg";
+import img3 from "@assets/stock_images/futuristic_humanoid__aef7d2e9.jpg";
 
 export function About() {
   return (
@@ -48,17 +48,17 @@ export function About() {
             <div className="grid grid-cols-2 gap-4">
               <TiltCard className="col-span-2" intensity={5}>
                 <div className="rounded-2xl overflow-hidden border border-white/10 shadow-2xl h-64">
-                  <img src={img1} alt="Working with robots" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
+                  <img src={img1} alt="Futuristic Humanoid" className="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-700" />
                 </div>
               </TiltCard>
               <TiltCard intensity={8}>
                 <div className="rounded-2xl overflow-hidden border border-white/10 shadow-xl h-48">
-                  <img src={img2} alt="AI Analysis" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
+                  <img src={img2} alt="AI Lab" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
                 </div>
               </TiltCard>
               <TiltCard intensity={8}>
                 <div className="rounded-2xl overflow-hidden border border-white/10 shadow-xl h-48">
-                  <img src={img3} alt="Robot Interaction" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
+                  <img src={img3} alt="Robot Interaction" className="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-700" />
                 </div>
               </TiltCard>
             </div>
