@@ -1,0 +1,202 @@
+1. Tech Stack (Strict)
+
+HTML5
+
+CSS3 (no frameworks)
+
+Vanilla JavaScript
+
+No backend
+
+No React / Bootstrap / Tailwind
+
+2. Design Language
+
+Dark background (black / charcoal)
+
+White text with purple & indigo gradients
+
+Large modern typography
+
+Corporate, premium feel
+
+Subtle 3D depth (NOT gaming / flashy)
+
+3. 3D Spice (Important)
+
+Add lightweight, performance-friendly 3D effects using:
+
+CSS transform: translateZ(), rotateX(), rotateY()
+
+Perspective containers (perspective: 1000px)
+
+Mouse-move based parallax (JavaScript)
+
+Depth shadows & glow layers
+
+❌ Do NOT use Three.js
+❌ Do NOT overload animations
+
+✔ Accenture-style = quiet confidence
+
+4. Page Structure (Single Page)
+🔹 Hero Section (3D Enhanced)
+
+Full screen hero
+
+Large bold headline:
+
+AI Engineer & Data Scientist
+Building Intelligent Systems for Health, Agriculture & Society
+
+Animated gradient accent line
+
+3D floating shapes / cards reacting to mouse movement
+
+CTA buttons with depth hover effect
+
+🔹 About Section
+
+Minimal consulting-style paragraph
+
+Slight card tilt on hover
+
+Soft 3D shadow elevation
+
+🔹 Skills Section (3D Cards)
+
+Grid of skill cards
+
+Each card:
+
+Slight 3D tilt on hover
+
+Depth shadow
+
+Glow accent
+
+Skill categories:
+
+AI & Machine Learning
+
+Data Science
+
+Computer Vision
+
+Backend & Systems
+
+Low-Level Programming
+
+Networking
+
+🔹 Projects Section (3D Slider)
+
+Create a horizontal slider / carousel with:
+
+AI-generated placeholder images
+
+3D card depth
+
+Perspective scaling (center card prominent)
+
+Smooth auto-scroll + arrows
+
+Projects to include:
+
+Real Projects
+
+AI Health Advisor (Multi-Disease Prediction)
+
+COVID-19 Early Warning AI System
+
+Smart Crop Yield Prediction (Computer Vision)
+
+Urdu AI Expert System for Farmers
+
+Stock Market AI Expert Advisor
+
+School Evaluation CMS
+
+Sample Complex Projects (Editable Later)
+
+National AI Health Risk Intelligence Platform
+
+Autonomous Agricultural AI Ecosystem
+
+Edge-AI Smart Medical Diagnostics System
+
+Real-Time Disease Surveillance Network
+
+🔹 Impact & Achievements
+
+Large typography
+
+Subtle depth layers
+
+Metrics-style presentation:
+
+Prime Minister Award Nominee
+
+AI for Health & Agriculture
+
+Leadership & Policy-aligned Innovation
+
+🔹 Vision & Leadership
+
+Minimal text
+
+Slight parallax scroll effect
+
+Consulting-tone statements
+
+🔹 Contact Section
+
+Minimal 3D input fields
+
+No backend logic
+
+Social icons with hover depth
+
+5. Animations & Interactions
+
+Smooth scroll
+
+Scroll-based fade + depth reveal
+
+Mouse-based parallax
+
+Hover elevation effects
+
+Fast performance on mobile
+
+6. Code Quality
+
+Files:
+
+index.html
+
+styles.css
+
+script.js
+
+Clean, modular JS
+
+Well-commented
+
+Easy to convert into backend later
+
+7. Final Notes
+
+Use AI-style futuristic placeholder images
+
+Professional consulting language
+
+Built for:
+
+Recruiters
+
+Consulting firms
+
+AI leadership roles
+
+Output must be fully working frontend
