@@ -1,33 +1,67 @@
 import { TiltCard } from "@/components/ui/tilt-card";
 import { motion } from "framer-motion";
+import img1 from "@assets/9_1765887500753.jpeg";
+import img2 from "@assets/8_1765887500755.jpeg";
+import img3 from "@assets/7_1765887500757.jpeg";
 
 export function About() {
   return (
     <section className="py-24 bg-background relative overflow-hidden">
       <div className="container px-4 md:px-6">
-        <div className="max-w-3xl mx-auto">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
           <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
+            initial={{ opacity: 0, x: -50 }}
+            whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
           >
-            <h2 className="text-3xl md:text-4xl font-bold mb-12 text-center">About Me</h2>
+            <h2 className="text-3xl md:text-5xl font-bold mb-8 font-display">
+              Bridging Research & <br/>
+              <span className="text-gradient">Real-World Impact</span>
+            </h2>
             
-            <TiltCard className="group glass-panel rounded-2xl p-8 md:p-12 border border-white/5 bg-gradient-to-br from-white/5 to-transparent">
-              <p className="text-lg md:text-xl text-gray-300 leading-relaxed font-light">
+            <div className="space-y-6 text-lg text-gray-300 font-light leading-relaxed">
+              <p>
                 I am a specialized AI consultant and engineer focused on high-impact solutions in healthcare and agriculture. 
-                My approach combines rigorous academic research with practical, scalable engineering. 
-                I don't just build models; I build resilient intelligent systems that solve real-world problems.
+                My approach combines rigorous academic research with practical, scalable engineering.
+              </p>
+              <p>
+                Beyond just building models, I architect resilient intelligent systems that solve complex real-world problems.
                 Currently bridging the gap between state-of-the-art deep learning and deployed applications in resource-constrained environments.
               </p>
-              
-              <div className="mt-8 flex gap-4 text-sm text-muted-foreground font-mono">
-                <span className="px-3 py-1 rounded-full border border-white/10 bg-white/5">Machine Learning</span>
-                <span className="px-3 py-1 rounded-full border border-white/10 bg-white/5">System Design</span>
-                <span className="px-3 py-1 rounded-full border border-white/10 bg-white/5">Research</span>
-              </div>
-            </TiltCard>
+            </div>
+            
+            <div className="mt-8 flex gap-4 text-sm text-muted-foreground font-mono">
+              <span className="px-4 py-2 rounded-full border border-white/10 bg-white/5 hover:bg-white/10 transition-colors cursor-default">Machine Learning</span>
+              <span className="px-4 py-2 rounded-full border border-white/10 bg-white/5 hover:bg-white/10 transition-colors cursor-default">System Design</span>
+              <span className="px-4 py-2 rounded-full border border-white/10 bg-white/5 hover:bg-white/10 transition-colors cursor-default">Research</span>
+            </div>
+          </motion.div>
+
+          <motion.div
+            initial={{ opacity: 0, x: 50 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.8 }}
+            className="relative"
+          >
+            <div className="grid grid-cols-2 gap-4">
+              <TiltCard className="col-span-2" intensity={5}>
+                <div className="rounded-2xl overflow-hidden border border-white/10 shadow-2xl h-64">
+                  <img src={img1} alt="Working with robots" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
+                </div>
+              </TiltCard>
+              <TiltCard intensity={8}>
+                <div className="rounded-2xl overflow-hidden border border-white/10 shadow-xl h-48">
+                  <img src={img2} alt="AI Analysis" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
+                </div>
+              </TiltCard>
+              <TiltCard intensity={8}>
+                <div className="rounded-2xl overflow-hidden border border-white/10 shadow-xl h-48">
+                  <img src={img3} alt="Robot Interaction" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
+                </div>
+              </TiltCard>
+            </div>
           </motion.div>
         </div>
       </div>

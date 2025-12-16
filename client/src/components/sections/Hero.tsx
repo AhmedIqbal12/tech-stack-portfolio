@@ -1,98 +1,93 @@
 import { useRef, useEffect } from "react";
 import { TiltCard } from "@/components/ui/tilt-card";
 import { Button } from "@/components/ui/button";
-import { ArrowRight, ChevronDown } from "lucide-react";
-import heroBg from "@assets/generated_images/abstract_neural_network_ai_brain.png";
-import { motion } from "framer-motion";
+import { ChevronDown } from "lucide-react";
+import heroVideo from "@assets/11_1765887500750.mp4";
+import heroImage from "@assets/10_1765887500751.jpeg";
+import { motion, useScroll, useTransform } from "framer-motion";
 
 export function Hero() {
   const containerRef = useRef<HTMLDivElement>(null);
-  const shapeRef1 = useRef<HTMLDivElement>(null);
-  const shapeRef2 = useRef<HTMLDivElement>(null);
-
-  useEffect(() => {
-    const handleMouseMove = (e: MouseEvent) => {
-      if (!containerRef.current) return;
-      const { clientX, clientY } = e;
-      const { innerWidth, innerHeight } = window;
-      
-      const moveX = (clientX - innerWidth / 2) / innerWidth;
-      const moveY = (clientY - innerHeight / 2) / innerHeight;
-
-      if (shapeRef1.current) {
-        shapeRef1.current.style.transform = `translate(${moveX * 50}px, ${moveY * 50}px)`;
-      }
-      if (shapeRef2.current) {
-        shapeRef2.current.style.transform = `translate(${moveX * -30}px, ${moveY * -30}px)`;
-      }
-    };
-
-    window.addEventListener("mousemove", handleMouseMove);
-    return () => window.removeEventListener("mousemove", handleMouseMove);
-  }, []);
+  const { scrollY } = useScroll();
+  const y1 = useTransform(scrollY, [0, 500], [0, 200]);
+  const y2 = useTransform(scrollY, [0, 500], [0, -100]);
 
   return (
     <section 
       ref={containerRef}
-      className="relative min-h-screen flex items-center justify-center overflow-hidden pt-16"
+      className="relative min-h-screen flex items-center justify-center overflow-hidden"
     >
-      {/* Background Image with Overlay */}
+      {/* Background Video Loop */}
       <div className="absolute inset-0 z-0">
-        <img 
-          src={heroBg} 
-          alt="AI Neural Network" 
-          className="w-full h-full object-cover opacity-20"
-        />
-        <div className="absolute inset-0 bg-gradient-to-b from-background via-background/80 to-background" />
+        <video 
+          autoPlay 
+          loop 
+          muted 
+          playsInline
+          className="w-full h-full object-cover opacity-60"
+        >
+          <source src={heroVideo} type="video/mp4" />
+        </video>
+        <div className="absolute inset-0 bg-gradient-to-b from-background/90 via-background/40 to-background" />
+        <div className="absolute inset-0 bg-black/20" /> {/* Extra darkening for contrast if needed */}
       </div>
 
-      {/* Floating 3D Shapes */}
-      <div 
-        ref={shapeRef1} 
-        className="absolute top-1/4 left-1/4 w-64 h-64 bg-purple-600/10 rounded-full blur-3xl z-0 pointer-events-none"
-      />
-      <div 
-        ref={shapeRef2} 
-        className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-indigo-600/10 rounded-full blur-3xl z-0 pointer-events-none"
-      />
-
-      <div className="container relative z-10 px-4 md:px-6 flex flex-col items-center text-center">
+      <div className="container relative z-10 px-4 md:px-6 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center pt-20">
         <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8 }}
-          className="max-w-4xl"
+          initial={{ opacity: 0, x: -50 }}
+          animate={{ opacity: 1, x: 0 }}
+          transition={{ duration: 0.8, delay: 0.2 }}
+          className="max-w-2xl"
         >
-          <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold tracking-tighter mb-6">
-            AI Engineer & <br />
-            <span className="text-gradient">Data Scientist</span>
+          {/* Text is minimal as requested, relying on the video's embedded text or just being subtle */}
+          <h1 className="text-4xl md:text-6xl font-bold tracking-tighter mb-6 sr-only">
+            AI Engineer & Data Scientist
           </h1>
           
-          <div className="h-1 w-32 bg-gradient-to-r from-indigo-500 to-purple-500 mx-auto mb-8 rounded-full" />
-          
-          <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-10 font-light leading-relaxed">
-            Building Intelligent Systems for Health, Agriculture & Society.
-            Transforming complex data into actionable insights through advanced machine learning and computer vision.
-          </p>
-
-          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
+          <div className="flex flex-col sm:flex-row gap-4">
             <TiltCard className="w-auto" intensity={10}>
-              <Button size="lg" className="bg-primary hover:bg-primary/90 text-white min-w-[160px] h-12 text-lg rounded-full shadow-[0_0_20px_rgba(124,58,237,0.3)] border border-white/10">
-                View Projects
-              </Button>
-            </TiltCard>
-            <TiltCard className="w-auto" intensity={10}>
-              <Button variant="outline" size="lg" className="bg-transparent hover:bg-white/5 border-white/20 text-white min-w-[160px] h-12 text-lg rounded-full backdrop-blur-sm">
-                Contact Me
+              <Button size="lg" className="bg-primary/90 hover:bg-primary text-white min-w-[160px] h-12 text-lg rounded-full shadow-[0_0_20px_rgba(124,58,237,0.3)] border border-white/10 backdrop-blur-md">
+                View My Work
               </Button>
             </TiltCard>
           </div>
         </motion.div>
+
+        <motion.div 
+          style={{ y: y2 }}
+          className="relative hidden lg:block"
+        >
+          <TiltCard intensity={15} className="relative z-10">
+            <div className="relative rounded-2xl overflow-hidden border border-white/10 shadow-2xl bg-black/20 backdrop-blur-sm">
+              <div className="absolute inset-0 bg-gradient-to-tr from-primary/20 to-transparent mix-blend-overlay z-10" />
+              <img 
+                src={heroImage} 
+                alt="AI Engineer at work" 
+                className="w-full h-auto object-cover opacity-90 hover:scale-105 transition-transform duration-700"
+              />
+            </div>
+          </TiltCard>
+          
+          {/* Floating decorative elements */}
+          <motion.div 
+            animate={{ y: [0, -20, 0] }}
+            transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}
+            className="absolute -top-10 -right-10 w-32 h-32 bg-primary/30 rounded-full blur-3xl" 
+          />
+          <motion.div 
+            animate={{ y: [0, 30, 0] }}
+            transition={{ duration: 7, repeat: Infinity, ease: "easeInOut" }}
+            className="absolute -bottom-10 -left-10 w-40 h-40 bg-indigo-500/20 rounded-full blur-3xl" 
+          />
+        </motion.div>
       </div>
 
-      <div className="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce text-muted-foreground">
+      <motion.div 
+        style={{ opacity: useTransform(scrollY, [0, 100], [1, 0]) }}
+        className="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce text-muted-foreground"
+      >
         <ChevronDown size={32} />
-      </div>
+      </motion.div>
     </section>
   );
 }

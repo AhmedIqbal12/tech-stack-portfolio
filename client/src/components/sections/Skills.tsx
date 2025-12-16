@@ -45,7 +45,7 @@ export function Skills() {
           viewport={{ once: true }}
           className="text-center mb-16"
         >
-          <h2 className="text-3xl md:text-4xl font-bold mb-4">Technical Expertise</h2>
+          <h2 className="text-3xl md:text-4xl font-bold mb-4 font-display">Technical Expertise</h2>
           <p className="text-muted-foreground max-w-2xl mx-auto">
             Comprehensive proficiency across the entire AI deployment lifecycle.
           </p>
@@ -61,20 +61,19 @@ export function Skills() {
               transition={{ delay: index * 0.1 }}
             >
               <TiltCard 
-                className="h-full bg-card/50 border border-white/5 rounded-xl p-6 hover:border-primary/50 transition-colors"
+                className="h-full bg-card/50 border border-white/5 rounded-xl p-6 hover:border-primary/50 transition-colors text-center"
                 intensity={5}
               >
-                <div className="flex items-center gap-4 mb-6">
-                  <div className="p-3 rounded-lg bg-primary/10 text-primary">
-                    <skill.icon size={24} />
+                <div className="flex flex-col items-center gap-4 mb-6">
+                  <div className="p-4 rounded-full bg-primary/10 text-primary shadow-[0_0_15px_rgba(124,58,237,0.2)]">
+                    <skill.icon size={32} />
                   </div>
-                  <h3 className="text-xl font-semibold">{skill.category}</h3>
+                  <h3 className="text-xl font-semibold font-display">{skill.category}</h3>
                 </div>
                 
-                <ul className="space-y-2">
+                <ul className="space-y-3">
                   {skill.items.map((item, i) => (
-                    <li key={i} className="flex items-center text-sm text-gray-400">
-                      <span className="w-1.5 h-1.5 rounded-full bg-primary/50 mr-2" />
+                    <li key={i} className="text-sm text-gray-400 hover:text-white transition-colors">
                       {item}
                     </li>
                   ))}

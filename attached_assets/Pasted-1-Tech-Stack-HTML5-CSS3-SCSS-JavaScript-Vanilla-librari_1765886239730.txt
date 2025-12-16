@@ -1,0 +1,155 @@
+1. Tech Stack
+
+HTML5
+
+CSS3 / SCSS
+
+JavaScript (Vanilla + libraries allowed)
+
+Three.js, GSAP, WebGL permitted for 3D animations
+
+Fully frontend, single page
+
+2. Hero / Banner Section
+
+Use loop video as background (provided by user)
+
+Do NOT add text over it (text already added by user)
+
+Include your picture(s) subtly layered / animated to tell a story
+
+Subtle 3D elements or floating shapes for depth
+
+Smooth parallax / scroll effect for layered images
+
+3. About Section
+
+Professional paragraph about you
+
+Include your images creatively to tell your story
+
+Subtle 3D elevation / tilt on images & cards
+
+4. Skills / Technical Expertise
+
+Center-align all technical expertise
+
+Categories:
+
+AI & Machine Learning
+
+Data Science
+
+Computer Vision
+
+Backend & Systems
+
+Low-Level Programming
+
+Networking
+
+Slight 3D tilt / hover glow
+
+Smooth scroll-based animations
+
+5. Projects Section (Apple-Style Slider)
+
+Horizontal slider / carousel with 3D depth
+
+Each project card includes:
+
+AI-generated placeholder or your image(s)
+
+Project title
+
+Short description
+
+Tags (AI, Health, ML, etc.)
+
+Include:
+
+All real projects
+
+100+ complex sample projects (editable later)
+
+Multiple images per project, just like Apple product sliders
+
+Smooth 3D transitions: center card prominent, side cards rotated/perspective
+
+Add storytelling element using your images within slider cards
+
+6. Impact & Achievements
+
+Large metrics-style typography
+
+Subtle 3D shadow layers
+
+Highlights:
+
+Prime Minister Award Nominee
+
+AI systems impacting Health & Agriculture
+
+Leadership & Policy-aligned Innovation
+
+7. Vision & Leadership
+
+Minimal text, consulting tone
+
+Parallax scroll effect
+
+Slight depth & hover effects
+
+8. Contact Section
+
+Minimal 3D input fields + hover depth
+
+Social links: LinkedIn, GitHub, Email
+
+Smooth scroll reveal
+
+9. Images & Media
+
+Include extra images throughout website for story & aesthetics
+
+Use your pictures creatively to showcase professional journey
+
+Project sliders must contain multiple images for each project
+
+10. Animations & Interactions
+
+Smooth scroll + fade-in
+
+Apple-style slider transitions with depth & perspective
+
+Hover elevation & glow for skills, buttons, and cards
+
+Parallax for hero/video and layered images
+
+High performance on desktop & mobile
+
+11. Code Quality
+
+Modular, well-commented
+
+Folder structure:
+
+index.html
+
+styles.css / styles.scss
+
+script.js / scripts.js
+
+Easy future backend integration
+
+12. Final Notes
+
+Use loop video in hero as provided
+
+Use all provided images creatively for storytelling
+
+Include 100+ sample complex projects with multiple images per project
+
+Fully interactive, visually stunning, 3D portfolio
+
+Apple + Accenture-inspired, recruiter-friendly
