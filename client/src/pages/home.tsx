@@ -1,5 +1,6 @@
 import { Hero } from "@/components/sections/Hero";
 import { About } from "@/components/sections/About";
+import { Quotes } from "@/components/sections/Quotes";
 import { Skills } from "@/components/sections/Skills";
 import { Projects } from "@/components/sections/Projects";
 import { Impact } from "@/components/sections/Impact";
@@ -11,6 +12,7 @@ export default function Home() {
     <main className="bg-background min-h-screen text-foreground selection:bg-primary/30">
       <Hero />
       <About />
+      <Quotes />
       <Skills />
       <Projects />
       <Impact />
